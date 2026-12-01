@@ -16,6 +16,26 @@ Rights: All rights reserved in the canonical published PDF. On Zenodo this work 
 Basu, J. K. (2026). *From Being to Species: An Interdisciplinary Systems-Integration Framework for Artificial and Human-Derived Digital Lineages*. Zenodo. https://doi.org/10.5281/zenodo.24334141  
 Rights: All rights reserved. Published 18 November 2026 as a preprint, not peer reviewed.
 
+## Additional published works
+
+**I — THE NEBULA (published 2026-11-30, version 1.0)**  
+Basu, J. K. (2026). *The Nebula: Genesis of Artificial Infrastructure Life*. Zenodo. https://doi.org/10.5281/zenodo.24682438  
+Rights: All rights reserved. Scientific preprint, not peer reviewed.
+
+**II — THE GALAXY (published 2026-11-30, version 1.0)**  
+Basu, J. K. (2026). *The Galaxy: Genesis of Artificial Technological Biodiversity*. Zenodo. https://doi.org/10.5281/zenodo.24697691  
+Rights: All rights reserved. Scientific preprint, not peer reviewed.
+
+**First-trilogy supplement (published 2026-12-01, version 1.0)**  
+Basu, J. K. (2026). *International Scientific Context for the SYNTAVA First Trilogy: Supplementary Literature Review and Reference Extension*. Zenodo. https://doi.org/10.5281/zenodo.24333760  
+Rights: All rights reserved. Scientific preprint, not peer reviewed.
+
+**DIGIBACSPORES (published 2026-11-30, version 1.0)**  
+Basu, J. K. (2026). *DigiBacSpores: Minimum Sufficient Informational Representation, Dormancy and Authorised Reconstitution of Artificial Life*. Zenodo. https://doi.org/10.5281/zenodo.24698394  
+Rights: All rights reserved. Scientific preprint, not peer reviewed.
+
+THE UNIVERSE is reserved, unpublished and has no DOI; it is not a citable published paper.
+
 ## Discovery and attribution
 
 - [Canonical series index](RESEARCH_SERIES.md)

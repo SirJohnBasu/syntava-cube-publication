@@ -19,7 +19,7 @@
 
 **II — BEING (this paper):** *From Living to Being — Part II: Digital DNA, Identity and the Emergence of Artificial Collective Beings* · **Published** 9 November 2026 · [DOI 10.5281/zenodo.24087577](https://doi.org/10.5281/zenodo.24087577).
 
-**III — SPECIES:** *From Being to Species: An Interdisciplinary Systems-Integration Framework for Artificial and Human-Derived Digital Lineages* · **IN PREPARATION — not published, no DOI.**
+**III — SPECIES:** *From Being to Species: An Interdisciplinary Systems-Integration Framework for Artificial and Human-Derived Digital Lineages* · **Published** 18 November 2026 · [DOI 10.5281/zenodo.24334141](https://doi.org/10.5281/zenodo.24334141).
 
 [Series-wide scientific index](../RESEARCH_SERIES.md).
 
